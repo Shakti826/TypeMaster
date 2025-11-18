@@ -1,0 +1,5 @@
+{
+  "name": "Typing Speed Test",
+  "description": "A web application inspired by monkeytype.com to test and improve your typing speed. It provides real-time feedback on words per minute (WPM), accuracy, and errors.",
+  "requestFramePermissions": []
+}
